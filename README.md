@@ -2,7 +2,7 @@
 
 Welcome to the **SQL Product Sales Analysis** project! This project focuses on analyzing sales and transactional data for a fictitious Pizza Hut store over a year. The analysis spans three complexity levels: **Basic**, **Intermediate**, and **Advanced** queries.
 
-This repository is structured as an interactive learning project. The SQL query files are provided as templates with detailed comments and descriptions, allowing you to write and run the SQL code yourself.
+This repository is structured as an interactive learning project. The query files are provided as templates with detailed comments and descriptions, allowing you to write and run the SQL code yourself.
 
 ---
 
